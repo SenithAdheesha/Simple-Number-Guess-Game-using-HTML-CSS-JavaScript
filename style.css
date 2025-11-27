@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game-container {
+  background: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+  border-radius: 12px;
+  animation: fadeIn 0.8s ease;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #5563d6;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Animations */
+.win {
+  color: green;
+  animation: pop 0.4s ease;
+}
+
+.lose {
+  color: red;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+.emoji-bg {
+  
+  position: fixed;
+  bottom: -20px;
+  font-size: 24px;
+  animation: floatUp 20s linear infinite;
+  opacity: 0.4;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-110vh);
+  }
+}
